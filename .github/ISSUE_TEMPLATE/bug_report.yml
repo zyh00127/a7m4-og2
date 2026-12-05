@@ -1,0 +1,113 @@
+name: Bug report
+description: Report a reproducible issue with the OG2 build
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Do not upload eMMC/p1 backups, serial numbers, personal data, or the full 757 MB BODYDATA.DAT.**
+        > Read docs/INSTALL.md and docs/FAQ.md first. Bricked camera? Use docs/RECOVERY.md; do not retry the SD update.
+
+  - type: input
+    id: camera
+    attributes:
+      label: Camera model and region
+      description: "Example: ILCE-7M4, mainland China"
+      placeholder: ILCE-7M4 / region
+    validations:
+      required: true
+
+  - type: input
+    id: before
+    attributes:
+      label: Firmware before install
+      placeholder: official 6.02
+    validations:
+      required: true
+
+  - type: input
+    id: after
+    attributes:
+      label: Firmware after install
+      placeholder: custom 6.01
+    validations:
+      required: true
+
+  - type: input
+    id: hash
+    attributes:
+      label: BODYDATA.DAT SHA-256
+      description: Output of certutil/shasum. Do not attach the file.
+      placeholder: 5ae4...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: install
+    attributes:
+      label: Install method
+      options:
+        - M4 Camera Tool 1.03 (Windows)
+        - Other Windows tool
+        - Mac port
+        - Pre-installed / unknown
+    validations:
+      required: true
+
+  - type: input
+    id: card
+    attributes:
+      label: Card and slot
+      placeholder: CFexpress Type A in slot 1 / Sony V60 SD in slot 1
+    validations:
+      required: true
+
+  - type: input
+    id: settings
+    attributes:
+      label: Recording settings
+      description: Format, frame rate, NTSC/PAL, Open Gate mode, proxy setting.
+      placeholder: XAVC HS 4K, 24p, NTSC, 4K 3:2, proxy off
+    validations:
+      required: true
+
+  - type: textarea
+    id: symptom
+    attributes:
+      label: What happened
+      description: Be specific. Include exact menu text and whether it is reproducible.
+      placeholder: The camera..., the file..., the menu...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / screenshots / short sample
+      description: Paste text, link a 5-10 second sample, or attach screenshots. No backups or personal data.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirm
+      options:
+        - label: I read docs/INSTALL.md and docs/FAQ.md.
+          required: true
+        - label: I did not upload an eMMC/p1 backup, serial number, or personal data.
+          required: true
+        - label: I understand this is unofficial firmware and the maintainer may not be able to recover my camera.
+          required: true
