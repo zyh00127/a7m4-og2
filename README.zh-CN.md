@@ -45,7 +45,7 @@
 
 | 文件 | 大小（字节） | SHA-256 |
 | --- | ---: | --- |
-| `BODYDATA.DAT` | 757,480,856 | `5ae4dc9e09d2f6eaee6ac84f3990dde2f7bdcd137a07d32341957d389b521a86` |
+| [`BODYDATA.DAT`](https://github.com/zyh00127/a7m4-og2/releases/download/v1.0.0-og2/BODYDATA.DAT) | 757,480,856 | `5ae4dc9e09d2f6eaee6ac84f3990dde2f7bdcd137a07d32341957d389b521a86` |
 | `M4_1.03_Windows_x64.zip`（上游安装器，不随包提供） | 84,657,615 | `9991f463758ccf56eef7422ae207eb9bd8804ec7f6435bd3861ddf4e68305074` |
 
 发布页：`https://github.com/zyh00127/a7m4-og2/releases/tag/v1.0.0-og2`（把 `zyh00127/a7m4-og2` 换成你的仓库）。
