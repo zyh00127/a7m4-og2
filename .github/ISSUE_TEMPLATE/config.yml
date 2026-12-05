@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Install guide
+    url: https://github.com/zyh00127/a7m4-og2/blob/main/docs/INSTALL.md
+    about: Read this before installing or asking for help.
+  - name: Recovery guide
+    url: https://github.com/zyh00127/a7m4-og2/blob/main/docs/RECOVERY.md
+    about: Black screen, boot loop, or fastboot recovery.
+  - name: FAQ
+    url: https://github.com/zyh00127/a7m4-og2/blob/main/docs/FAQ.md
+    about: Common questions about 5.7K, 4K60, version 6.01, and containers.
+  - name: Discussions
+    url: https://github.com/zyh00127/a7m4-og2/discussions
+    about: General questions and show-your-footage threads.
